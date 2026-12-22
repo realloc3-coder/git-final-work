@@ -1,0 +1,1 @@
+zachetnaya rabota po git
