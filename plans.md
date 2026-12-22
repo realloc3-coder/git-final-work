@@ -1,3 +1,3 @@
-plan 1 izuchit Git and Github
-plan 2 osvoit pull request i code review
-plan 3 nastroit Github actions
+- План 1: изучить базовые команды Git и работу с GitHub
+- План 2: освоить ветвление, Pull Request и code review
+- План 3: настроить CI-workflow в GitHub Actions
